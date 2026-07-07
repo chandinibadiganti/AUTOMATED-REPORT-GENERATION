@@ -25,4 +25,5 @@ Through this project, I gained practical experience in data analysis, file handl
 Overall, this project successfully demonstrates the use of Python for automating data analysis and report generation. It highlights the efficiency of combining data processing with document creation to produce accurate, professional, and reusable reports. This experience has enhanced my confidence in developing automation solutions using Python and has expanded my knowledge of real-world software development practices.
 
 ## OUTPUTS:
+### Dataset Preview
 <img width="489" height="486" alt="Image" src="https://github.com/user-attachments/assets/c0e781c6-617f-41da-b805-1dd1f7395bff" />
